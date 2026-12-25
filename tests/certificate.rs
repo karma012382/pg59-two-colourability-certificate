@@ -1,0 +1,11 @@
+use pg59_certificate::{altered, check, setup};
+
+#[test]
+fn accepts_the_certificate_and_rejects_altered_copies() {
+    let proof = include_bytes!("../pg59.proof");
+    let (params, vk) = setup();
+    assert!(check(&params, &vk, proof));
+    for (name, bytes) in altered(proof) {
+        assert!(!check(&params, &vk, &bytes), "accepted: {name}");
+    }
+}

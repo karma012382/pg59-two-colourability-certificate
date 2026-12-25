@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you refer to this certificate, please cite it as below."
+type: software
+title: "A two-colourability certificate for PG(5,9): verification package"
+version: 0.1.0
+date-released: 2026-12-25
+doi: 10.5281/zenodo.25627299
+authors:
+  - name: "KΛRMA Research"
+abstract: >-
+  Verification-only package for a Halo2 zero-knowledge proof that the 66,430
+  points of the projective space PG(5,9) can be coloured with two colours such
+  that none of its 49,031,983 lines has only one colour. To our knowledge, as of
+  25 December 2026, this is the first determination of chi_9(6) = 2, subject to
+  the assumptions of the proof system.
+keywords:
+  - finite projective geometry
+  - chromatic number
+  - blocking sets
+  - zero-knowledge proof
+  - Halo2
+references:
+  - type: article
+    title: "The chromatic number of finite projective spaces"
+    authors:
+      - family-names: Bishnoi
+        given-names: Anurag
+      - family-names: "Cames van Batenburg"
+        given-names: Wouter
+      - family-names: Ravi
+        given-names: Ananthakrishnan
+    year: 2026
+    url: "https://arxiv.org/abs/2512.01760v3"
+  - type: article
+    title: "New small values and recursive bounds for colourings of finite projective spaces"
+    authors:
+      - family-names: Tomar
+        given-names: "Tejasvi Singh"
+    year: 2026
+    url: "https://hexagonmath.org/2612.06318v1"
