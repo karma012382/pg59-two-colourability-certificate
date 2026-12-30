@@ -62,3 +62,7 @@ One colour is not enough, because PG(5,9) contains a line. With the certificate 
 For comparison, [T. S. Tomar, New small values and recursive bounds for colourings of finite projective spaces, Hexagon, Theorem 1.1](https://hexagonmath.org/2612.06318v1) gives χ₉(5) = 2 and χ₉(n) ≤ ⌈(n+3)/4⌉. For n = 6 this and the trivial lower bound leave 2 ≤ χ₉(6) ≤ 3. Theorem 3 of Bishnoi, Cames van Batenburg and Ravi gives χ₉(n) ≤ 2n/9+O(1).
 
 [Halo2 project](https://github.com/zcash/halo2)
+
+## Contact
+
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm
