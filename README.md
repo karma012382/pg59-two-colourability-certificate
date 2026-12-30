@@ -2,9 +2,9 @@
 
 This package verifies a Halo2 zero-knowledge proof that the points of the projective space PG(5,9) can be coloured with two colours such that no line has only one colour. It follows that χ₉(6) = 2. The result holds under the correctness and soundness assumptions of the specified Halo2 implementation. The privacy of the colouring rests on the zero-knowledge property of the same proof system.
 
-The package contains the proof, the verifier source and pinned dependencies. It does not contain a colouring, a description of one, a search routine, a proving key or a proof generator. The constraints are fixed by the public geometry.
+The package contains the proof, the verifier source and pinned dependencies. The proof establishes that such a colouring exists while keeping the colouring private. The constraints are fixed by the public geometry.
 
-Priority claim: subject to the proof-system assumptions above, this is to our knowledge, as of 25 December 2026, the first determination of χ₉(6). The bounds implied by the published results we consulted were 2 ≤ χ₉(6) ≤ 3. The consequence below improves the leading coefficient of the published bound χ₉(n) ≤ 2n/9+O(1) from 2/9 to 1/5. Released by KΛRMA Research. First public release: 25 December 2026 (UTC), [doi:10.5281/zenodo.25627299](https://doi.org/10.5281/zenodo.25627299).
+To our knowledge this is the first determination of χ₉(6). The bounds implied by the published results we consulted were 2 ≤ χ₉(6) ≤ 3. The consequence below improves the leading coefficient of the published bound χ₉(n) ≤ 2n/9+O(1) from 2/9 to 1/5. Released by KΛRMA Research. First public release: 25 December 2026 (UTC), [doi:10.5281/zenodo.25627299](https://doi.org/10.5281/zenodo.25627299).
 
 ## Independent check
 
@@ -19,9 +19,7 @@ Both commands must exit successfully. The second prints `ACCEPT PG(5,9) two-colo
 
 The verifier exits with 0 for an accepted proof, with 1 and the word `REJECT` for a rejected or unreadable file, and with 2 for wrong arguments. It recreates the commitment parameters and the verification key locally from the source. No key or claimed result is read from a file. There is no trusted setup.
 
-A local run of the compiled verifier took about 12 seconds on a 12-core desktop (about 120 seconds of processor time) and 0.5 GiB of memory. The geometry tests need about 0.3 GiB. Compilation has different requirements. `SHA256SUMS` lists the other files of the package.
-
-The proof is randomized and was generated with fresh randomness from the operating system. It is not bound to a date or an author.
+A local run of the compiled verifier took about 12 seconds on a 12-core desktop (about 120 seconds of processor time) and 0.5 GiB of memory. The geometry tests need about 0.3 GiB. `SHA256SUMS` lists the other files of the package.
 
 ## Statement
 
@@ -61,6 +59,6 @@ One colour is not enough, because PG(5,9) contains a line. With the certificate 
 - χ₉(n) ≤ ⌈(n+4)/5⌉ for all n ≥ 2, and
 - R₉(2;k) ≥ 5k−3 for all k ≥ 2, because χ₉(5k−4) ≤ k.
 
-For comparison, [T. S. Tomar, New small values and recursive bounds for colourings of finite projective spaces, Hexagon, Theorem 1.1](https://hexagonmath.org/2612.06318v1) gives χ₉(5) = 2 and χ₉(n) ≤ ⌈(n+3)/4⌉. For n = 6 this and the trivial lower bound leave 2 ≤ χ₉(6) ≤ 3. Theorem 3 of Bishnoi, Cames van Batenburg and Ravi gives χ₉(n) ≤ 2n/9+O(1). The literature was last consulted on 25 December 2026. No optimality of the coefficient 1/5 is asserted.
+For comparison, [T. S. Tomar, New small values and recursive bounds for colourings of finite projective spaces, Hexagon, Theorem 1.1](https://hexagonmath.org/2612.06318v1) gives χ₉(5) = 2 and χ₉(n) ≤ ⌈(n+3)/4⌉. For n = 6 this and the trivial lower bound leave 2 ≤ χ₉(6) ≤ 3. Theorem 3 of Bishnoi, Cames van Batenburg and Ravi gives χ₉(n) ≤ 2n/9+O(1).
 
 [Halo2 project](https://github.com/zcash/halo2)
